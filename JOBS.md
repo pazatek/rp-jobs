@@ -4,45 +4,39 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** November 04, 2026 at 08:01 PM CST | **Total:** 38
+**Updated:** December 08, 2026 at 12:34 AM CST | **Total:** 32
 
 ---
 
 | Company | Position | Posted | Link |
 | ------- | -------- | ------ | ---- |
-| University of Illinois Research Park/EnterpriseWorks | Event Support & Operations Associate | Nov 04, 2026 02:59 PM CST | [Apply](https://researchpark.illinois.edu/job/event-support-operations-associate-part-or-full-time/) |
+| Rivian | UIUC Research Park Intern – Thermal Analysis | Dec 01, 2026 04:59 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-thermal-analysis/) |
+| Rivian | UIUC Research Park Intern – FPGA Design | Dec 01, 2026 04:56 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-fpga-design-copy/) |
+| Foxconn Interconnect Technology (FIT) | Research Engineering Manager – Advanced Manufacturing and Emerging Technologies | Nov 30, 2026 02:11 PM CST | [Apply](https://researchpark.illinois.edu/job/research-engineering-manager-advanced-manufacturing-and-emerging-technologies/) |
+| Synchrony | Credit Modeling Intern – Spring 2027 | Nov 25, 2026 12:46 PM CST | [Apply](https://researchpark.illinois.edu/job/credit-modeling-intern-spring-2027/) |
+| Illinois Ventures | Illinois Ventures Extra Help – Venture Analyst | Nov 24, 2026 01:32 PM CST | [Apply](https://researchpark.illinois.edu/job/illinois-ventures-extra-help-venture-analyst/) |
+| Rivian | UIUC Research Park Intern – ADAS HW Systems Validation | Nov 19, 2026 03:16 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-adas-hw-systems-validation-2/) |
+| GigaCrop | Greenhouse Research Assistant | Nov 19, 2026 03:13 PM CST | [Apply](https://researchpark.illinois.edu/job/greenhouse-research-assistant/) |
+| GigaCrop | Research Assistant, Plant Transformation | Nov 19, 2026 12:18 PM CST | [Apply](https://researchpark.illinois.edu/job/research-assistant-plant-transformation/) |
+| GigaCrop | Research Associate, Plant Transformation | Nov 19, 2026 12:11 PM CST | [Apply](https://researchpark.illinois.edu/job/research-associate-plant-transformation/) |
+| Synchrony | Workforce Planning & Operations AI Use Case Development – Spring 2027 | Nov 13, 2026 04:24 PM CST | [Apply](https://researchpark.illinois.edu/job/workforce-planning-operations-ai-use-case-development-spring-2027/) |
+| Synchrony | Emerging Technology Intern – Summer 2027 | Nov 13, 2026 04:22 PM CST | [Apply](https://researchpark.illinois.edu/job/emerging-technology-intern-summer-2027/) |
+| Synchrony | Data and Analytics Intern – Summer 2027 | Nov 13, 2026 04:22 PM CST | [Apply](https://researchpark.illinois.edu/job/data-and-analytics-intern-summer-2027/) |
+| Synchrony | Business Intern – Summer 2027 | Nov 13, 2026 04:21 PM CST | [Apply](https://researchpark.illinois.edu/job/business-intern-summer-2027/) |
+| Synchrony | UX/UI & Product Design Intern – Spring 2027 | Nov 13, 2026 04:21 PM CST | [Apply](https://researchpark.illinois.edu/job/ux-ui-product-design-intern-spring-2027/) |
+| Synchrony | Enterprise Risk Analytics Intern – Spring 2027 | Nov 13, 2026 04:21 PM CST | [Apply](https://researchpark.illinois.edu/job/enterprise-risk-analytics-intern-spring-2027/) |
+| Synchrony | Acquisition Strategy & Analytics Intern – Spring 2027 | Nov 13, 2026 04:20 PM CST | [Apply](https://researchpark.illinois.edu/job/acquisition-strategy-analytics-intern-spring-2027/) |
+| Rivian | UIUC Research Park Intern – Computation Methods, Thermal Analysis | Nov 09, 2026 12:57 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-computation-methods-thermal-analysis/) |
+| Rivian | UIUC Research Park Intern – ML AI Motor Controls Algorithm | Nov 09, 2026 12:54 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-ml-ai-motor-controls-algorithm/) |
 | StructureIQ, Inc. | Structural Engineering Research Intern | Nov 04, 2026 09:43 AM CST | [Apply](https://researchpark.illinois.edu/job/structureiq-inc-champaign-il-8-structural-engineering-research-intern/) |
 | Neptune North | AI Engineer | Nov 02, 2026 01:49 PM CST | [Apply](https://researchpark.illinois.edu/job/ai-engineer/) |
 | Neptune North | Software Developer | Nov 02, 2026 01:46 PM CST | [Apply](https://researchpark.illinois.edu/job/software-developer-2/) |
 | Neptune North | Data Engineer | Nov 02, 2026 01:38 PM CST | [Apply](https://researchpark.illinois.edu/job/data-engineer-2/) |
 | Neptune North | Test Automation Engineer | Nov 02, 2026 01:25 PM CST | [Apply](https://researchpark.illinois.edu/job/test-automation-engineer-copy/) |
 | Neptune North | Calypso Developer | Nov 02, 2026 01:18 PM CST | [Apply](https://researchpark.illinois.edu/job/calypso-developer/) |
-| Applied Pavement Technology | Graphic Designer | Oct 22, 2026 03:08 PM CST | [Apply](https://researchpark.illinois.edu/job/49646/) |
-| MSA | Water Engineering Intern (2027) | Oct 19, 2026 03:47 PM CST | [Apply](https://researchpark.illinois.edu/job/water-engineering-intern-2027/) |
-| MSA | Structural Engineering Intern | Oct 19, 2026 03:45 PM CST | [Apply](https://researchpark.illinois.edu/job/structural-engineering-intern/) |
-| MSA | Public Works Engineering Intern (2027) | Oct 19, 2026 03:43 PM CST | [Apply](https://researchpark.illinois.edu/job/public-works-engineering-intern-2027/) |
-| MSA | Senior Project Engineer (Water/Wastewater) | Oct 19, 2026 03:12 PM CST | [Apply](https://researchpark.illinois.edu/job/senior-project-engineer-water-wastewater-2/) |
-| MSA | Project Manager Engineering (Water/Wastewater) | Oct 19, 2026 03:11 PM CST | [Apply](https://researchpark.illinois.edu/job/project-manager-engineering-water-wastewater/) |
-| MSA | Structural Engineer (S.E.) Transportation Bridges | Oct 19, 2026 03:07 PM CST | [Apply](https://researchpark.illinois.edu/job/structural-engineer-s-e-transportation-bridges/) |
-| MSA | Senior Project Engineer (Water Treatment/Potable Water) | Oct 19, 2026 03:04 PM CST | [Apply](https://researchpark.illinois.edu/job/senior-project-engineer-water-treatment-potable-water/) |
-| John Deere | Senior Software Engineer | Oct 19, 2026 02:52 PM CST | [Apply](https://researchpark.illinois.edu/job/senior-software-engineer-4/) |
 | Rivian | UIUC Research Park Intern – Low Voltage Electronics | Oct 19, 2026 01:00 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-low-voltage-electronics-2/) |
-| Cache Energy | Embedded Hardware & Controls Engineering Intern | Oct 15, 2026 03:57 PM CST | [Apply](https://researchpark.illinois.edu/job/embedded-hardware-controls-engineering-intern/) |
-| AGCO | Business Intelligence Intern – Spring 2027 | Oct 15, 2026 01:00 PM CST | [Apply](https://researchpark.illinois.edu/job/business-intelligence-intern-spring-2027/) |
-| AGCO | AI and Data Science Intern – Spring 2027 | Oct 15, 2026 12:52 PM CST | [Apply](https://researchpark.illinois.edu/job/ai-and-data-science/) |
-| AGCO | Agricultural Business Analytics Intern – Summer 2027 | Oct 15, 2026 12:30 PM CST | [Apply](https://researchpark.illinois.edu/job/agricultural-business-analytics-intern-summer-2027/) |
-| University of Illinois Office of Corporate Relations | Design Intern | Oct 14, 2026 08:40 AM CST | [Apply](https://researchpark.illinois.edu/job/design-intern-2/) |
-| Novark | Sales and Marketing Intern | Oct 13, 2026 02:51 PM CST | [Apply](https://researchpark.illinois.edu/job/sales-and-marketing-intern/) |
-| RV Tech | Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027) | Oct 12, 2026 09:55 AM CST | [Apply](https://researchpark.illinois.edu/job/embedded-systems-software-engineering-intern-at-uiuc-research-park-january-august-2027/) |
-| RV Tech | Hardware Thermal Simulation Engineering Intern (January-August 2027) | Oct 12, 2026 09:49 AM CST | [Apply](https://researchpark.illinois.edu/job/hardware-thermal-simulation-engineering-intern-january-august-2027/) |
-| Synchrony | Acquisition Strategy & Analytics Intern – Spring 2027 | Oct 12, 2026 09:43 AM CST | [Apply](https://researchpark.illinois.edu/job/acquisition-strategy-analytics-intern-spring-2027/) |
-| Synchrony | Enterprise Risk Analytics Intern – Spring 2027 | Oct 12, 2026 09:41 AM CST | [Apply](https://researchpark.illinois.edu/job/enterprise-risk-analytics-intern-spring-2027/) |
-| Synchrony | UX/UI & Product Design Intern – Spring 2027 | Oct 12, 2026 09:37 AM CST | [Apply](https://researchpark.illinois.edu/job/ux-ui-product-design-intern-spring-2027/) |
 | John Deere | Part-Time Student – Product Engineering | Oct 12, 2026 09:30 AM CST | [Apply](https://researchpark.illinois.edu/job/part-time-student-product-engineering/) |
 | John Deere | Part-Time Student – Software Engineer – Data | Oct 06, 2026 11:21 AM CST | [Apply](https://researchpark.illinois.edu/job/part-time-student-software-engineer-data/) |
-| Synchrony | Business Intern – Summer 2027 | Oct 06, 2026 11:13 AM CST | [Apply](https://researchpark.illinois.edu/job/business-intern-summer-2027/) |
-| Synchrony | Data and Analytics Intern – Summer 2027 | Oct 06, 2026 11:10 AM CST | [Apply](https://researchpark.illinois.edu/job/data-and-analytics-intern-summer-2027/) |
-| Synchrony | Emerging Technology Intern – Summer 2027 | Oct 06, 2026 11:07 AM CST | [Apply](https://researchpark.illinois.edu/job/emerging-technology-intern-summer-2027/) |
 | PAR Technology | Software Engineer | Oct 06, 2026 10:31 AM CST | [Apply](https://researchpark.illinois.edu/job/par-software-engineer-2/) |
 | John Deere | Part-Time Student – UX Research | Oct 02, 2026 08:30 AM CST | [Apply](https://researchpark.illinois.edu/job/john-deere-champaign-il-8-part-time-student-ux-research/) |
 | John Deere | Part-Time Student – Software Engineer | Oct 02, 2026 08:26 AM CST | [Apply](https://researchpark.illinois.edu/job/john-deere-champaign-il-8-part-time-student-software-engineer/) |
@@ -52,19 +46,20 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 38 postings)
+### Job Posting Times (Based on 32 postings)
 
 ```
 Jobs
 
-  8 AM │█████████████ 3
-  9 AM │███████████████████████████████████ 8
+  8 AM │████████ 2
+  9 AM │█████████████ 3
  10 AM │████████ 2
- 11 AM │█████████████████ 4
- 12 PM │████████ 2
+ 11 AM │████ 1
+ 12 PM │██████████████████████ 5
   1 PM │███████████████████████████████ 7
-  2 PM │█████████████ 3
-  3 PM │████████████████████████████████████████ 9
+  2 PM │████ 1
+  3 PM │████████ 2
+  4 PM │████████████████████████████████████████ 9
        └────────────────────────────────────────
         0                                       9
 ```

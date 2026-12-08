@@ -1,32 +1,581 @@
 [
   {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49632",
-    "company": "University of Illinois Research Park/EnterpriseWorks",
-    "position": "Event Support & Operations Associate",
-    "link": "https://researchpark.illinois.edu/job/event-support-operations-associate-part-or-full-time/",
-    "posted_date": "Wed, 04 Nov 2026 20:59:26 +0000",
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49906",
+    "company": "Rivian",
+    "position": "UIUC Research Park Intern \u2013 Thermal Analysis",
+    "link": "https://researchpark.illinois.edu/job/uiuc-research-park-intern-thermal-analysis/",
+    "posted_date": "Tue, 01 Dec 2026 22:59:38 +0000",
     "published_parsed": [
       2026,
-      11,
-      4,
-      20,
+      12,
+      1,
+      22,
       59,
-      26,
-      2,
-      308,
+      38,
+      1,
+      335,
       0
     ],
-    "discovered_date": "2026-10-20T18:04:10.368190",
+    "discovered_date": "2026-12-08T06:34:07.273200",
     "badges": {
       "min_gpa": null,
       "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [
+        "Junior",
+        "Senior"
+      ],
+      "majors": [
+        "Mechanical Engineering",
+        "Electrical Engineering"
+      ],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49902",
+    "company": "Rivian",
+    "position": "UIUC Research Park Intern \u2013 FPGA Design",
+    "link": "https://researchpark.illinois.edu/job/uiuc-research-park-intern-fpga-design-copy/",
+    "posted_date": "Tue, 01 Dec 2026 22:56:54 +0000",
+    "published_parsed": [
+      2026,
+      12,
+      1,
+      22,
+      56,
+      54,
+      1,
+      335,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273209",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [
+        "Electrical Engineering",
+        "Computer Engineering",
+        "Computer Science"
+      ],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49885",
+    "company": "Foxconn Interconnect Technology (FIT)",
+    "position": "Research Engineering Manager \u2013 Advanced Manufacturing and Emerging Technologies",
+    "link": "https://researchpark.illinois.edu/job/research-engineering-manager-advanced-manufacturing-and-emerging-technologies/",
+    "posted_date": "Mon, 30 Nov 2026 20:11:46 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      30,
+      20,
+      11,
+      46,
+      0,
+      334,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273211",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": null,
+      "cpt_opt_required": false,
+      "uiuc_only": false,
+      "class_years": [],
+      "majors": [],
+      "job_type": "full-time",
+      "work_mode": "in-person",
+      "duration": null
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49878",
+    "company": "Synchrony",
+    "position": "Credit Modeling Intern \u2013 Spring 2027",
+    "link": "https://researchpark.illinois.edu/job/credit-modeling-intern-spring-2027/",
+    "posted_date": "Wed, 25 Nov 2026 18:46:59 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      25,
+      18,
+      46,
+      59,
+      2,
+      329,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273212",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49872",
+    "company": "Illinois Ventures",
+    "position": "Illinois Ventures Extra Help \u2013 Venture Analyst",
+    "link": "https://researchpark.illinois.edu/job/illinois-ventures-extra-help-venture-analyst/",
+    "posted_date": "Tue, 24 Nov 2026 19:32:28 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      24,
+      19,
+      32,
+      28,
+      1,
+      328,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273213",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": null,
       "cpt_opt_required": false,
       "uiuc_only": false,
       "class_years": [],
       "majors": [],
       "job_type": "part-time",
+      "work_mode": "hybrid",
+      "duration": null
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49859",
+    "company": "Rivian",
+    "position": "UIUC Research Park Intern \u2013 ADAS HW Systems Validation",
+    "link": "https://researchpark.illinois.edu/job/uiuc-research-park-intern-adas-hw-systems-validation-2/",
+    "posted_date": "Thu, 19 Nov 2026 21:16:49 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      19,
+      21,
+      16,
+      49,
+      3,
+      323,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273214",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [
+        "Electrical Engineering",
+        "Computer Engineering",
+        "Computer Science"
+      ],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49846",
+    "company": "GigaCrop",
+    "position": "Greenhouse Research Assistant",
+    "link": "https://researchpark.illinois.edu/job/greenhouse-research-assistant/",
+    "posted_date": "Thu, 19 Nov 2026 21:13:26 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      19,
+      21,
+      13,
+      26,
+      3,
+      323,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273215",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": null,
+      "cpt_opt_required": false,
+      "uiuc_only": false,
+      "class_years": [],
+      "majors": [],
+      "job_type": "full-time",
       "work_mode": "in-person",
       "duration": null
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49844",
+    "company": "GigaCrop",
+    "position": "Research Assistant, Plant Transformation",
+    "link": "https://researchpark.illinois.edu/job/research-assistant-plant-transformation/",
+    "posted_date": "Thu, 19 Nov 2026 18:18:22 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      19,
+      18,
+      18,
+      22,
+      3,
+      323,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273216",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": null,
+      "cpt_opt_required": false,
+      "uiuc_only": false,
+      "class_years": [],
+      "majors": [],
+      "job_type": "full-time",
+      "work_mode": "in-person",
+      "duration": null
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49839",
+    "company": "GigaCrop",
+    "position": "Research Associate, Plant Transformation",
+    "link": "https://researchpark.illinois.edu/job/research-associate-plant-transformation/",
+    "posted_date": "Thu, 19 Nov 2026 18:11:39 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      19,
+      18,
+      11,
+      39,
+      3,
+      323,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273217",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": null,
+      "cpt_opt_required": false,
+      "uiuc_only": false,
+      "class_years": [],
+      "majors": [],
+      "job_type": "full-time",
+      "work_mode": "in-person",
+      "duration": null
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49830",
+    "company": "Synchrony",
+    "position": "Workforce Planning & Operations AI Use Case Development \u2013 Spring 2027",
+    "link": "https://researchpark.illinois.edu/job/workforce-planning-operations-ai-use-case-development-spring-2027/",
+    "posted_date": "Fri, 13 Nov 2026 22:24:48 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      13,
+      22,
+      24,
+      48,
+      4,
+      317,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273218",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "majors": [
+        "Computer Science",
+        "Data Science",
+        "Information Systems",
+        "Business Analytics",
+        "Mechanical Engineering",
+        "Electrical Engineering"
+      ],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49519",
+    "company": "Synchrony",
+    "position": "Emerging Technology Intern \u2013 Summer 2027",
+    "link": "https://researchpark.illinois.edu/job/emerging-technology-intern-summer-2027/",
+    "posted_date": "Fri, 13 Nov 2026 22:22:12 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      13,
+      22,
+      22,
+      12,
+      4,
+      317,
+      0
+    ],
+    "discovered_date": "2026-10-06T20:03:34.685572",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Summer 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49521",
+    "company": "Synchrony",
+    "position": "Data and Analytics Intern \u2013 Summer 2027",
+    "link": "https://researchpark.illinois.edu/job/data-and-analytics-intern-summer-2027/",
+    "posted_date": "Fri, 13 Nov 2026 22:22:03 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      13,
+      22,
+      22,
+      3,
+      4,
+      317,
+      0
+    ],
+    "discovered_date": "2026-10-06T20:03:34.685571",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Summer 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49523",
+    "company": "Synchrony",
+    "position": "Business Intern \u2013 Summer 2027",
+    "link": "https://researchpark.illinois.edu/job/business-intern-summer-2027/",
+    "posted_date": "Fri, 13 Nov 2026 22:21:55 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      13,
+      22,
+      21,
+      55,
+      4,
+      317,
+      0
+    ],
+    "discovered_date": "2026-10-06T20:03:34.685569",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Summer 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49550",
+    "company": "Synchrony",
+    "position": "UX/UI & Product Design Intern \u2013 Spring 2027",
+    "link": "https://researchpark.illinois.edu/job/ux-ui-product-design-intern-spring-2027/",
+    "posted_date": "Fri, 13 Nov 2026 22:21:47 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      13,
+      22,
+      21,
+      47,
+      4,
+      317,
+      0
+    ],
+    "discovered_date": "2026-10-12T17:31:34.382369",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49554",
+    "company": "Synchrony",
+    "position": "Enterprise Risk Analytics Intern \u2013 Spring 2027",
+    "link": "https://researchpark.illinois.edu/job/enterprise-risk-analytics-intern-spring-2027/",
+    "posted_date": "Fri, 13 Nov 2026 22:21:34 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      13,
+      22,
+      21,
+      34,
+      4,
+      317,
+      0
+    ],
+    "discovered_date": "2026-10-12T17:31:34.382368",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [
+        "Computer Science",
+        "Data Science",
+        "Statistics",
+        "Mathematics",
+        "Electrical Engineering",
+        "Mechanical Engineering"
+      ],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49556",
+    "company": "Synchrony",
+    "position": "Acquisition Strategy & Analytics Intern \u2013 Spring 2027",
+    "link": "https://researchpark.illinois.edu/job/acquisition-strategy-analytics-intern-spring-2027/",
+    "posted_date": "Fri, 13 Nov 2026 22:20:36 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      13,
+      22,
+      20,
+      36,
+      4,
+      317,
+      0
+    ],
+    "discovered_date": "2026-10-12T17:31:34.382366",
+    "badges": {
+      "min_gpa": "3.0",
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49815",
+    "company": "Rivian",
+    "position": "UIUC Research Park Intern \u2013 Computation Methods, Thermal Analysis",
+    "link": "https://researchpark.illinois.edu/job/uiuc-research-park-intern-computation-methods-thermal-analysis/",
+    "posted_date": "Mon, 09 Nov 2026 18:57:23 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      9,
+      18,
+      57,
+      23,
+      0,
+      313,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273223",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [
+        "Engineering"
+      ],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49814",
+    "company": "Rivian",
+    "position": "UIUC Research Park Intern \u2013 ML AI Motor Controls Algorithm",
+    "link": "https://researchpark.illinois.edu/job/uiuc-research-park-intern-ml-ai-motor-controls-algorithm/",
+    "posted_date": "Mon, 09 Nov 2026 18:54:41 +0000",
+    "published_parsed": [
+      2026,
+      11,
+      9,
+      18,
+      54,
+      41,
+      0,
+      313,
+      0
+    ],
+    "discovered_date": "2026-12-08T06:34:07.273224",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [
+        "Computer Science",
+        "Computer Engineering",
+        "Electrical Engineering",
+        "Physics"
+      ],
+      "job_type": "internship",
+      "work_mode": null,
+      "duration": "Spring 2027"
     }
   },
   {
@@ -224,299 +773,6 @@
     }
   },
   {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49646",
-    "company": "Applied Pavement Technology",
-    "position": "Graphic Designer",
-    "link": "https://researchpark.illinois.edu/job/49646/",
-    "posted_date": "Thu, 22 Oct 2026 20:08:19 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      22,
-      20,
-      8,
-      19,
-      3,
-      295,
-      0
-    ],
-    "discovered_date": "2026-10-22T21:37:00.859769",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [],
-      "job_type": "full-time",
-      "work_mode": "hybrid",
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49628",
-    "company": "MSA",
-    "position": "Water Engineering Intern (2027)",
-    "link": "https://researchpark.illinois.edu/job/water-engineering-intern-2027/",
-    "posted_date": "Mon, 19 Oct 2026 20:47:23 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      20,
-      47,
-      23,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T23:56:42.822077",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering",
-        "Environmental Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Summer 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49626",
-    "company": "MSA",
-    "position": "Structural Engineering Intern",
-    "link": "https://researchpark.illinois.edu/job/structural-engineering-intern/",
-    "posted_date": "Mon, 19 Oct 2026 20:45:59 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      20,
-      45,
-      59,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T23:56:42.822084",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering",
-        "Structural Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Summer 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49624",
-    "company": "MSA",
-    "position": "Public Works Engineering Intern (2027)",
-    "link": "https://researchpark.illinois.edu/job/public-works-engineering-intern-2027/",
-    "posted_date": "Mon, 19 Oct 2026 20:43:45 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      20,
-      43,
-      45,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T23:56:42.822086",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering",
-        "Environmental Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Summer 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49622",
-    "company": "MSA",
-    "position": "Senior Project Engineer (Water/Wastewater)",
-    "link": "https://researchpark.illinois.edu/job/senior-project-engineer-water-wastewater-2/",
-    "posted_date": "Mon, 19 Oct 2026 20:12:46 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      20,
-      12,
-      46,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T20:40:29.992074",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering",
-        "Environmental Engineering"
-      ],
-      "job_type": "full-time",
-      "work_mode": "hybrid",
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49620",
-    "company": "MSA",
-    "position": "Project Manager Engineering (Water/Wastewater)",
-    "link": "https://researchpark.illinois.edu/job/project-manager-engineering-water-wastewater/",
-    "posted_date": "Mon, 19 Oct 2026 20:11:15 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      20,
-      11,
-      15,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T20:40:29.992083",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering",
-        "Environmental Engineering"
-      ],
-      "job_type": "full-time",
-      "work_mode": "hybrid",
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49617",
-    "company": "MSA",
-    "position": "Structural Engineer (S.E.) Transportation Bridges",
-    "link": "https://researchpark.illinois.edu/job/structural-engineer-s-e-transportation-bridges/",
-    "posted_date": "Mon, 19 Oct 2026 20:07:00 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      20,
-      7,
-      0,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T20:40:29.992085",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering"
-      ],
-      "job_type": "full-time",
-      "work_mode": null,
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49615",
-    "company": "MSA",
-    "position": "Senior Project Engineer (Water Treatment/Potable Water)",
-    "link": "https://researchpark.illinois.edu/job/senior-project-engineer-water-treatment-potable-water/",
-    "posted_date": "Mon, 19 Oct 2026 20:04:38 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      20,
-      4,
-      38,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T20:40:29.992086",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering",
-        "Environmental Engineering"
-      ],
-      "job_type": "full-time",
-      "work_mode": "hybrid",
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49612",
-    "company": "John Deere",
-    "position": "Senior Software Engineer",
-    "link": "https://researchpark.illinois.edu/job/senior-software-engineer-4/",
-    "posted_date": "Mon, 19 Oct 2026 19:52:43 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      19,
-      19,
-      52,
-      43,
-      0,
-      292,
-      0
-    ],
-    "discovered_date": "2026-10-19T20:40:29.992087",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Computer Science",
-        "Software Engineering"
-      ],
-      "job_type": "full-time",
-      "work_mode": "in-person",
-      "duration": null
-    }
-  },
-  {
     "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49600",
     "company": "Rivian",
     "position": "UIUC Research Park Intern \u2013 Low Voltage Electronics",
@@ -545,376 +801,6 @@
       ],
       "job_type": "internship",
       "work_mode": null,
-      "duration": "Spring 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49589",
-    "company": "Cache Energy",
-    "position": "Embedded Hardware & Controls Engineering Intern",
-    "link": "https://researchpark.illinois.edu/job/embedded-hardware-controls-engineering-intern/",
-    "posted_date": "Thu, 15 Oct 2026 20:57:49 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      15,
-      20,
-      57,
-      49,
-      3,
-      288,
-      0
-    ],
-    "discovered_date": "2026-10-15T23:41:54.964959",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Electrical Engineering",
-        "Computer Engineering",
-        "Mechanical Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49578",
-    "company": "AGCO",
-    "position": "Business Intelligence Intern \u2013 Spring 2027",
-    "link": "https://researchpark.illinois.edu/job/business-intelligence-intern-spring-2027/",
-    "posted_date": "Thu, 15 Oct 2026 18:00:26 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      15,
-      18,
-      0,
-      26,
-      3,
-      288,
-      0
-    ],
-    "discovered_date": "2026-10-15T21:04:14.946776",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [
-        "Junior",
-        "Senior"
-      ],
-      "majors": [
-        "Data Analytics",
-        "Business Analytics",
-        "Information Systems",
-        "Statistics",
-        "Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": null,
-      "duration": "Spring 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49571",
-    "company": "AGCO",
-    "position": "AI and Data Science Intern \u2013 Spring 2027",
-    "link": "https://researchpark.illinois.edu/job/ai-and-data-science/",
-    "posted_date": "Thu, 15 Oct 2026 17:52:32 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      15,
-      17,
-      52,
-      32,
-      3,
-      288,
-      0
-    ],
-    "discovered_date": "2026-10-15T21:04:14.946784",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [
-        "Junior",
-        "Senior"
-      ],
-      "majors": [
-        "Computer Science",
-        "Data Science",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Software Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Spring 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49568",
-    "company": "AGCO",
-    "position": "Agricultural Business Analytics Intern \u2013 Summer 2027",
-    "link": "https://researchpark.illinois.edu/job/agricultural-business-analytics-intern-summer-2027/",
-    "posted_date": "Thu, 15 Oct 2026 17:30:32 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      15,
-      17,
-      30,
-      32,
-      3,
-      288,
-      0
-    ],
-    "discovered_date": "2026-10-15T21:04:14.946786",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Agricultural Business",
-        "Agricultural Economics",
-        "Business Analytics",
-        "Economics"
-      ],
-      "job_type": "part-time",
-      "work_mode": "in-person",
-      "duration": "Spring 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=48901",
-    "company": "University of Illinois Office of Corporate Relations",
-    "position": "Design Intern",
-    "link": "https://researchpark.illinois.edu/job/design-intern-2/",
-    "posted_date": "Wed, 14 Oct 2026 13:40:57 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      14,
-      13,
-      40,
-      57,
-      2,
-      287,
-      0
-    ],
-    "discovered_date": "2026-10-14T18:07:36.014379",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [],
-      "job_type": "internship",
-      "work_mode": "hybrid",
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49564",
-    "company": "Novark",
-    "position": "Sales and Marketing Intern",
-    "link": "https://researchpark.illinois.edu/job/sales-and-marketing-intern/",
-    "posted_date": "Tue, 13 Oct 2026 19:51:54 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      13,
-      19,
-      51,
-      54,
-      1,
-      286,
-      0
-    ],
-    "discovered_date": "2026-10-13T20:49:17.420587",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [],
-      "job_type": "internship",
-      "work_mode": null,
-      "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49562",
-    "company": "RV Tech",
-    "position": "Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)",
-    "link": "https://researchpark.illinois.edu/job/embedded-systems-software-engineering-intern-at-uiuc-research-park-january-august-2027/",
-    "posted_date": "Mon, 12 Oct 2026 14:55:11 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      12,
-      14,
-      55,
-      11,
-      0,
-      285,
-      0
-    ],
-    "discovered_date": "2026-10-12T17:31:34.382358",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": true,
-      "class_years": [],
-      "majors": [
-        "Computer Science",
-        "Computer Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "January - August 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49558",
-    "company": "RV Tech",
-    "position": "Hardware Thermal Simulation Engineering Intern (January-August 2027)",
-    "link": "https://researchpark.illinois.edu/job/hardware-thermal-simulation-engineering-intern-january-august-2027/",
-    "posted_date": "Mon, 12 Oct 2026 14:49:54 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      12,
-      14,
-      49,
-      54,
-      0,
-      285,
-      0
-    ],
-    "discovered_date": "2026-10-12T17:31:34.382365",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Mechanical Engineering",
-        "Aerospace Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "January-August 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49556",
-    "company": "Synchrony",
-    "position": "Acquisition Strategy & Analytics Intern \u2013 Spring 2027",
-    "link": "https://researchpark.illinois.edu/job/acquisition-strategy-analytics-intern-spring-2027/",
-    "posted_date": "Mon, 12 Oct 2026 14:43:24 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      12,
-      14,
-      43,
-      24,
-      0,
-      285,
-      0
-    ],
-    "discovered_date": "2026-10-12T17:31:34.382366",
-    "badges": {
-      "min_gpa": "3.0",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": true,
-      "class_years": [],
-      "majors": [],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Spring 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49554",
-    "company": "Synchrony",
-    "position": "Enterprise Risk Analytics Intern \u2013 Spring 2027",
-    "link": "https://researchpark.illinois.edu/job/enterprise-risk-analytics-intern-spring-2027/",
-    "posted_date": "Mon, 12 Oct 2026 14:41:32 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      12,
-      14,
-      41,
-      32,
-      0,
-      285,
-      0
-    ],
-    "discovered_date": "2026-10-12T17:31:34.382368",
-    "badges": {
-      "min_gpa": "3.0",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": true,
-      "class_years": [],
-      "majors": [
-        "Computer Science",
-        "Data Science",
-        "Statistics",
-        "Mathematics",
-        "Electrical Engineering",
-        "Mechanical Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Spring 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49550",
-    "company": "Synchrony",
-    "position": "UX/UI & Product Design Intern \u2013 Spring 2027",
-    "link": "https://researchpark.illinois.edu/job/ux-ui-product-design-intern-spring-2027/",
-    "posted_date": "Mon, 12 Oct 2026 14:37:30 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      12,
-      14,
-      37,
-      30,
-      0,
-      285,
-      0
-    ],
-    "discovered_date": "2026-10-12T17:31:34.382369",
-    "badges": {
-      "min_gpa": "3.0",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": true,
-      "class_years": [],
-      "majors": [],
-      "job_type": "internship",
-      "work_mode": "in-person",
       "duration": "Spring 2027"
     }
   },
@@ -995,96 +881,6 @@
       "job_type": "part-time",
       "work_mode": "in-person",
       "duration": null
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49523",
-    "company": "Synchrony",
-    "position": "Business Intern \u2013 Summer 2027",
-    "link": "https://researchpark.illinois.edu/job/business-intern-summer-2027/",
-    "posted_date": "Tue, 06 Oct 2026 16:13:23 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      6,
-      16,
-      13,
-      23,
-      1,
-      279,
-      0
-    ],
-    "discovered_date": "2026-10-06T20:03:34.685569",
-    "badges": {
-      "min_gpa": "3.0",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": true,
-      "class_years": [],
-      "majors": [],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Summer 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49521",
-    "company": "Synchrony",
-    "position": "Data and Analytics Intern \u2013 Summer 2027",
-    "link": "https://researchpark.illinois.edu/job/data-and-analytics-intern-summer-2027/",
-    "posted_date": "Tue, 06 Oct 2026 16:10:07 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      6,
-      16,
-      10,
-      7,
-      1,
-      279,
-      0
-    ],
-    "discovered_date": "2026-10-06T20:03:34.685571",
-    "badges": {
-      "min_gpa": "3.0",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": true,
-      "class_years": [],
-      "majors": [],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Summer 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49519",
-    "company": "Synchrony",
-    "position": "Emerging Technology Intern \u2013 Summer 2027",
-    "link": "https://researchpark.illinois.edu/job/emerging-technology-intern-summer-2027/",
-    "posted_date": "Tue, 06 Oct 2026 16:07:36 +0000",
-    "published_parsed": [
-      2026,
-      10,
-      6,
-      16,
-      7,
-      36,
-      1,
-      279,
-      0
-    ],
-    "discovered_date": "2026-10-06T20:03:34.685572",
-    "badges": {
-      "min_gpa": "3.0",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": true,
-      "class_years": [],
-      "majors": [],
-      "job_type": "internship",
-      "work_mode": "in-person",
-      "duration": "Summer 2027"
     }
   },
   {
