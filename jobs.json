@@ -1,5 +1,83 @@
 [
   {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49962",
+    "company": "Mondel\u0113z International",
+    "position": "FutureLab Research & Development (R&D) Spring 2027 Internship",
+    "link": "https://researchpark.illinois.edu/job/futurelab-research-development-rd-spring-2027-internship/",
+    "posted_date": "Thu, 10 Dec 2026 19:23:59 +0000",
+    "published_parsed": [
+      2026,
+      12,
+      10,
+      19,
+      23,
+      59,
+      3,
+      344,
+      0
+    ],
+    "discovered_date": "2026-12-11T01:17:41.006930",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": null,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [
+        "Sophomore",
+        "Junior"
+      ],
+      "majors": [
+        "Computer Science",
+        "Mathematics",
+        "Chemistry",
+        "Physics",
+        "Food Science",
+        "Material Science",
+        "Consumer Science",
+        "Psychology",
+        "Physiology",
+        "Psychiatry"
+      ],
+      "job_type": "internship",
+      "work_mode": "in-person",
+      "duration": "Spring 2027"
+    }
+  },
+  {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49960",
+    "company": "Rivian",
+    "position": "UIUC Research Park Intern \u2013 Data Analytics Intern",
+    "link": "https://researchpark.illinois.edu/job/uiuc-research-park-intern-data-analytics-intern/",
+    "posted_date": "Thu, 10 Dec 2026 18:39:21 +0000",
+    "published_parsed": [
+      2026,
+      12,
+      10,
+      18,
+      39,
+      21,
+      3,
+      344,
+      0
+    ],
+    "discovered_date": "2026-12-11T01:17:41.006940",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": true,
+      "class_years": [],
+      "majors": [
+        "Computer Science",
+        "Data Science",
+        "Electrical Engineering"
+      ],
+      "job_type": "internship",
+      "work_mode": "hybrid",
+      "duration": "Spring 2027"
+    }
+  },
+  {
     "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49906",
     "company": "Rivian",
     "position": "UIUC Research Park Intern \u2013 Thermal Analysis",

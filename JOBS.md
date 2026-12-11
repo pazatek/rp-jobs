@@ -4,12 +4,14 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 09, 2026 at 05:13 PM CST | **Total:** 32
+**Updated:** December 10, 2026 at 07:17 PM CST | **Total:** 34
 
 ---
 
 | Company | Position | Posted | Link |
 | ------- | -------- | ------ | ---- |
+| Mondelēz International | FutureLab Research & Development (R&D) Spring 2027 Internship | Dec 10, 2026 01:23 PM CST | [Apply](https://researchpark.illinois.edu/job/futurelab-research-development-rd-spring-2027-internship/) |
+| Rivian | UIUC Research Park Intern – Data Analytics Intern | Dec 10, 2026 12:39 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-data-analytics-intern/) |
 | Rivian | UIUC Research Park Intern – Thermal Analysis | Dec 01, 2026 04:59 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-thermal-analysis/) |
 | Rivian | UIUC Research Park Intern – FPGA Design | Dec 01, 2026 04:56 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-fpga-design-copy/) |
 | Foxconn Interconnect Technology (FIT) | Research Engineering Manager – Advanced Manufacturing and Emerging Technologies | Nov 30, 2026 02:11 PM CST | [Apply](https://researchpark.illinois.edu/job/research-engineering-manager-advanced-manufacturing-and-emerging-technologies/) |
@@ -46,7 +48,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 32 postings)
+### Job Posting Times (Based on 34 postings)
 
 ```
 Jobs
@@ -55,8 +57,8 @@ Jobs
   9 AM │█████████████ 3
  10 AM │████████ 2
  11 AM │████ 1
- 12 PM │██████████████████████ 5
-  1 PM │███████████████████████████████ 7
+ 12 PM │██████████████████████████ 6
+  1 PM │███████████████████████████████████ 8
   2 PM │████ 1
   3 PM │████████ 2
   4 PM │████████████████████████████████████████ 9
