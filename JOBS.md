@@ -4,7 +4,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 10, 2026 at 07:17 PM CST | **Total:** 34
+**Updated:** December 11, 2026 at 07:18 PM CST | **Total:** 33
 
 ---
 
@@ -35,7 +35,6 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 | Neptune North | Software Developer | Nov 02, 2026 01:46 PM CST | [Apply](https://researchpark.illinois.edu/job/software-developer-2/) |
 | Neptune North | Data Engineer | Nov 02, 2026 01:38 PM CST | [Apply](https://researchpark.illinois.edu/job/data-engineer-2/) |
 | Neptune North | Test Automation Engineer | Nov 02, 2026 01:25 PM CST | [Apply](https://researchpark.illinois.edu/job/test-automation-engineer-copy/) |
-| Neptune North | Calypso Developer | Nov 02, 2026 01:18 PM CST | [Apply](https://researchpark.illinois.edu/job/calypso-developer/) |
 | Rivian | UIUC Research Park Intern – Low Voltage Electronics | Oct 19, 2026 01:00 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-low-voltage-electronics-2/) |
 | John Deere | Part-Time Student – Product Engineering | Oct 12, 2026 09:30 AM CST | [Apply](https://researchpark.illinois.edu/job/part-time-student-product-engineering/) |
 | John Deere | Part-Time Student – Software Engineer – Data | Oct 06, 2026 11:21 AM CST | [Apply](https://researchpark.illinois.edu/job/part-time-student-software-engineer-data/) |
@@ -48,7 +47,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 34 postings)
+### Job Posting Times (Based on 33 postings)
 
 ```
 Jobs
@@ -58,7 +57,7 @@ Jobs
  10 AM │████████ 2
  11 AM │████ 1
  12 PM │██████████████████████████ 6
-  1 PM │███████████████████████████████████ 8
+  1 PM │███████████████████████████████ 7
   2 PM │████ 1
   3 PM │████████ 2
   4 PM │████████████████████████████████████████ 9

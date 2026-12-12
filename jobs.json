@@ -817,40 +817,6 @@
     }
   },
   {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49776",
-    "company": "Neptune North",
-    "position": "Calypso Developer",
-    "link": "https://researchpark.illinois.edu/job/calypso-developer/",
-    "posted_date": "Mon, 02 Nov 2026 19:18:21 +0000",
-    "published_parsed": [
-      2026,
-      11,
-      2,
-      19,
-      18,
-      21,
-      0,
-      306,
-      0
-    ],
-    "discovered_date": "2026-11-03T00:52:43.337785",
-    "badges": {
-      "min_gpa": "3.3",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Computer Science",
-        "Engineering",
-        "Mathematics"
-      ],
-      "job_type": "full-time",
-      "work_mode": null,
-      "duration": null
-    }
-  },
-  {
     "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49600",
     "company": "Rivian",
     "position": "UIUC Research Park Intern \u2013 Low Voltage Electronics",
