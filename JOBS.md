@@ -4,7 +4,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 11, 2026 at 07:18 PM CST | **Total:** 33
+**Updated:** December 14, 2026 at 10:43 PM CST | **Total:** 32
 
 ---
 
@@ -42,18 +42,17 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 | John Deere | Part-Time Student – UX Research | Oct 02, 2026 08:30 AM CST | [Apply](https://researchpark.illinois.edu/job/john-deere-champaign-il-8-part-time-student-ux-research/) |
 | John Deere | Part-Time Student – Software Engineer | Oct 02, 2026 08:26 AM CST | [Apply](https://researchpark.illinois.edu/job/john-deere-champaign-il-8-part-time-student-software-engineer/) |
 | Caterpillar | 2027 Engineering Corporate Parallel Co-op Program | Aug 20, 2026 10:30 AM CST | [Apply](https://researchpark.illinois.edu/job/2027-engineering-corporate-parallel-co-op-program/) |
-| Caterpillar | 2027 Summer Corporate Intern – Engineering | Aug 20, 2026 09:53 AM CST | [Apply](https://researchpark.illinois.edu/job/2027-summer-corporate-intern-engineering/) |
 
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 33 postings)
+### Job Posting Times (Based on 32 postings)
 
 ```
 Jobs
 
   8 AM │████████ 2
-  9 AM │█████████████ 3
+  9 AM │████████ 2
  10 AM │████████ 2
  11 AM │████ 1
  12 PM │██████████████████████████ 6
