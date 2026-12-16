@@ -4,7 +4,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 15, 2026 at 09:34 PM CST | **Total:** 32
+**Updated:** December 16, 2026 at 12:44 PM CST | **Total:** 31
 
 ---
 
@@ -30,7 +30,6 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 | Synchrony | Acquisition Strategy & Analytics Intern – Spring 2027 | Nov 13, 2026 04:20 PM CST | [Apply](https://researchpark.illinois.edu/job/acquisition-strategy-analytics-intern-spring-2027/) |
 | Rivian | UIUC Research Park Intern – Computation Methods, Thermal Analysis | Nov 09, 2026 12:57 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-computation-methods-thermal-analysis/) |
 | Rivian | UIUC Research Park Intern – ML AI Motor Controls Algorithm | Nov 09, 2026 12:54 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-ml-ai-motor-controls-algorithm/) |
-| StructureIQ, Inc. | Structural Engineering Research Intern | Nov 04, 2026 09:43 AM CST | [Apply](https://researchpark.illinois.edu/job/structureiq-inc-champaign-il-8-structural-engineering-research-intern/) |
 | Neptune North | AI Engineer | Nov 02, 2026 01:49 PM CST | [Apply](https://researchpark.illinois.edu/job/ai-engineer/) |
 | Neptune North | Software Developer | Nov 02, 2026 01:46 PM CST | [Apply](https://researchpark.illinois.edu/job/software-developer-2/) |
 | Neptune North | Data Engineer | Nov 02, 2026 01:38 PM CST | [Apply](https://researchpark.illinois.edu/job/data-engineer-2/) |
@@ -46,13 +45,13 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 32 postings)
+### Job Posting Times (Based on 31 postings)
 
 ```
 Jobs
 
   8 AM │████████ 2
-  9 AM │████████ 2
+  9 AM │████ 1
  10 AM │████████ 2
  11 AM │████ 1
  12 PM │██████████████████████████ 6

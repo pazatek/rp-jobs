@@ -657,38 +657,6 @@
     }
   },
   {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49798",
-    "company": "StructureIQ, Inc.",
-    "position": "Structural Engineering Research Intern",
-    "link": "https://researchpark.illinois.edu/job/structureiq-inc-champaign-il-8-structural-engineering-research-intern/",
-    "posted_date": "Wed, 04 Nov 2026 15:43:45 +0000",
-    "published_parsed": [
-      2026,
-      11,
-      4,
-      15,
-      43,
-      45,
-      2,
-      308,
-      0
-    ],
-    "discovered_date": "2026-11-04T21:53:47.112158",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Civil Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": null,
-      "duration": null
-    }
-  },
-  {
     "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49786",
     "company": "Neptune North",
     "position": "AI Engineer",
