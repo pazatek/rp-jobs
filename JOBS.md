@@ -4,7 +4,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 18, 2026 at 05:07 PM CST | **Total:** 31
+**Updated:** December 21, 2026 at 11:42 AM CST | **Total:** 25
 
 ---
 
@@ -17,10 +17,6 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 | Foxconn Interconnect Technology (FIT) | Research Engineering Manager – Advanced Manufacturing and Emerging Technologies | Nov 30, 2026 02:11 PM CST | [Apply](https://researchpark.illinois.edu/job/research-engineering-manager-advanced-manufacturing-and-emerging-technologies/) |
 | Synchrony | Credit Modeling Intern – Spring 2027 | Nov 25, 2026 12:46 PM CST | [Apply](https://researchpark.illinois.edu/job/credit-modeling-intern-spring-2027/) |
 | Illinois Ventures | Illinois Ventures Extra Help – Venture Analyst | Nov 24, 2026 01:32 PM CST | [Apply](https://researchpark.illinois.edu/job/illinois-ventures-extra-help-venture-analyst/) |
-| Rivian | U. of I. Research Park Intern – ADAS HW Systems Validation | Nov 19, 2026 03:16 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-adas-hw-systems-validation-2/) |
-| GigaCrop | Greenhouse Research Assistant | Nov 19, 2026 03:13 PM CST | [Apply](https://researchpark.illinois.edu/job/greenhouse-research-assistant/) |
-| GigaCrop | Research Assistant, Plant Transformation | Nov 19, 2026 12:18 PM CST | [Apply](https://researchpark.illinois.edu/job/research-assistant-plant-transformation/) |
-| GigaCrop | Research Associate, Plant Transformation | Nov 19, 2026 12:11 PM CST | [Apply](https://researchpark.illinois.edu/job/research-associate-plant-transformation/) |
 | Synchrony | Workforce Planning & Operations AI Use Case Development – Spring 2027 | Nov 13, 2026 04:24 PM CST | [Apply](https://researchpark.illinois.edu/job/workforce-planning-operations-ai-use-case-development-spring-2027/) |
 | Synchrony | Emerging Technology Intern – Summer 2027 | Nov 13, 2026 04:22 PM CST | [Apply](https://researchpark.illinois.edu/job/emerging-technology-intern-summer-2027/) |
 | Synchrony | Data and Analytics Intern – Summer 2027 | Nov 13, 2026 04:22 PM CST | [Apply](https://researchpark.illinois.edu/job/data-and-analytics-intern-summer-2027/) |
@@ -28,8 +24,6 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 | Synchrony | UX/UI & Product Design Intern – Spring 2027 | Nov 13, 2026 04:21 PM CST | [Apply](https://researchpark.illinois.edu/job/ux-ui-product-design-intern-spring-2027/) |
 | Synchrony | Enterprise Risk Analytics Intern – Spring 2027 | Nov 13, 2026 04:21 PM CST | [Apply](https://researchpark.illinois.edu/job/enterprise-risk-analytics-intern-spring-2027/) |
 | Synchrony | Acquisition Strategy & Analytics Intern – Spring 2027 | Nov 13, 2026 04:20 PM CST | [Apply](https://researchpark.illinois.edu/job/acquisition-strategy-analytics-intern-spring-2027/) |
-| Rivian | U. of I. Research Park Intern – Computation Methods, Thermal Analysis | Nov 09, 2026 12:57 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-computation-methods-thermal-analysis/) |
-| Rivian | U. of I. Research Park Intern – ML AI Motor Controls Algorithm | Nov 09, 2026 12:54 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-ml-ai-motor-controls-algorithm/) |
 | Neptune North | AI Engineer | Nov 02, 2026 01:49 PM CST | [Apply](https://researchpark.illinois.edu/job/ai-engineer/) |
 | Neptune North | Software Developer | Nov 02, 2026 01:46 PM CST | [Apply](https://researchpark.illinois.edu/job/software-developer-2/) |
 | Neptune North | Data Engineer | Nov 02, 2026 01:38 PM CST | [Apply](https://researchpark.illinois.edu/job/data-engineer-2/) |
@@ -45,7 +39,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 31 postings)
+### Job Posting Times (Based on 25 postings)
 
 ```
 Jobs
@@ -54,10 +48,9 @@ Jobs
   9 AM │████ 1
  10 AM │████████ 2
  11 AM │████ 1
- 12 PM │██████████████████████████ 6
+ 12 PM │████████ 2
   1 PM │███████████████████████████████ 7
   2 PM │████ 1
-  3 PM │████████ 2
   4 PM │████████████████████████████████████████ 9
        └────────────────────────────────────────
         0                                       9
