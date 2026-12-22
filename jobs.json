@@ -626,6 +626,43 @@
     }
   },
   {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49564",
+    "company": "Novark",
+    "position": "Sales and Marketing Intern",
+    "link": "https://researchpark.illinois.edu/job/sales-and-marketing-intern/",
+    "posted_date": "Tue, 13 Oct 2026 19:51:54 +0000",
+    "published_parsed": [
+      2026,
+      10,
+      13,
+      19,
+      51,
+      54,
+      1,
+      286,
+      0
+    ],
+    "discovered_date": "2026-12-22T21:03:51.121074",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": null,
+      "cpt_opt_required": false,
+      "uiuc_only": false,
+      "class_years": [
+        "Senior"
+      ],
+      "majors": [
+        "Engineering",
+        "Business",
+        "Marketing",
+        "Communications"
+      ],
+      "job_type": "internship",
+      "work_mode": null,
+      "duration": null
+    }
+  },
+  {
     "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49548",
     "company": "John Deere",
     "position": "Part-Time Student \u2013 Product Engineering",

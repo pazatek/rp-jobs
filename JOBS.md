@@ -4,7 +4,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 22, 2026 at 09:40 AM CST | **Total:** 25
+**Updated:** December 22, 2026 at 03:04 PM CST | **Total:** 26
 
 ---
 
@@ -29,6 +29,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 | Neptune North | Data Engineer | Nov 02, 2026 01:38 PM CST | [Apply](https://researchpark.illinois.edu/job/data-engineer-2/) |
 | Neptune North | Test Automation Engineer | Nov 02, 2026 01:25 PM CST | [Apply](https://researchpark.illinois.edu/job/test-automation-engineer-copy/) |
 | Rivian | U. of I. Research Park Intern – Low Voltage Electronics | Oct 19, 2026 01:00 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-low-voltage-electronics-2/) |
+| Novark | Sales and Marketing Intern | Oct 13, 2026 02:51 PM CST | [Apply](https://researchpark.illinois.edu/job/sales-and-marketing-intern/) |
 | John Deere | Part-Time Student – Product Engineering | Oct 12, 2026 09:30 AM CST | [Apply](https://researchpark.illinois.edu/job/part-time-student-product-engineering/) |
 | John Deere | Part-Time Student – Software Engineer – Data | Oct 06, 2026 11:21 AM CST | [Apply](https://researchpark.illinois.edu/job/part-time-student-software-engineer-data/) |
 | PAR Technology | Software Engineer | Oct 06, 2026 10:31 AM CST | [Apply](https://researchpark.illinois.edu/job/par-software-engineer-2/) |
@@ -39,7 +40,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 25 postings)
+### Job Posting Times (Based on 26 postings)
 
 ```
 Jobs
@@ -50,7 +51,7 @@ Jobs
  11 AM │████ 1
  12 PM │████████ 2
   1 PM │███████████████████████████████ 7
-  2 PM │████ 1
+  2 PM │████████ 2
   4 PM │████████████████████████████████████████ 9
        └────────────────────────────────────────
         0                                       9
