@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=52439",
+    "company": "EarthSense, Inc.",
+    "position": "Hardware Engineer, Autonomy Systems",
+    "link": "https://researchpark.illinois.edu/job/earthsense-inc-champaign-il-4-hardware-engineer-autonomy-systems/",
+    "posted_date": "Tue, 22 Dec 2026 19:22:31 +0000",
+    "published_parsed": [
+      2026,
+      12,
+      22,
+      19,
+      22,
+      31,
+      1,
+      356,
+      0
+    ],
+    "discovered_date": "2026-12-23T15:37:56.297054",
+    "badges": {
+      "min_gpa": null,
+      "visa_sponsorship": false,
+      "cpt_opt_required": false,
+      "uiuc_only": false,
+      "class_years": [],
+      "majors": [
+        "Mechanical Engineering",
+        "Electrical Engineering"
+      ],
+      "job_type": "full-time",
+      "work_mode": null,
+      "duration": null
+    }
+  },
+  {
     "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49962",
     "company": "Mondel\u0113z International",
     "position": "FutureLab Research & Development (R&D) Spring 2027 Internship",
@@ -205,36 +238,6 @@
       "job_type": "internship",
       "work_mode": "in-person",
       "duration": "Spring 2027"
-    }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49872",
-    "company": "Illinois Ventures",
-    "position": "Illinois Ventures Extra Help \u2013 Venture Analyst",
-    "link": "https://researchpark.illinois.edu/job/illinois-ventures-extra-help-venture-analyst/",
-    "posted_date": "Tue, 24 Nov 2026 19:32:28 +0000",
-    "published_parsed": [
-      2026,
-      11,
-      24,
-      19,
-      32,
-      28,
-      1,
-      328,
-      0
-    ],
-    "discovered_date": "2026-12-08T06:34:07.273213",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [],
-      "job_type": "part-time",
-      "work_mode": "hybrid",
-      "duration": null
     }
   },
   {
