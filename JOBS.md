@@ -4,7 +4,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 23, 2026 at 07:14 PM CST | **Total:** 26
+**Updated:** December 24, 2026 at 09:32 AM CST | **Total:** 26
 
 ---
 
