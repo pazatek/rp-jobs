@@ -847,41 +847,5 @@
       "work_mode": "in-person",
       "duration": null
     }
-  },
-  {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49247",
-    "company": "Caterpillar",
-    "position": "2027 Engineering Corporate Parallel Co-op Program",
-    "link": "https://researchpark.illinois.edu/job/2027-engineering-corporate-parallel-co-op-program/",
-    "posted_date": "Thu, 20 Aug 2026 15:30:39 +0000",
-    "published_parsed": [
-      2026,
-      8,
-      20,
-      15,
-      30,
-      39,
-      3,
-      232,
-      0
-    ],
-    "discovered_date": "2026-08-20T16:45:05.643744",
-    "badges": {
-      "min_gpa": "3.0",
-      "visa_sponsorship": false,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [
-        "Mechanical Engineering",
-        "Electrical Engineering",
-        "Computer Engineering",
-        "Agricultural Engineering",
-        "Aerospace Engineering"
-      ],
-      "job_type": "internship",
-      "work_mode": "hybrid",
-      "duration": "Summer 2027"
-    }
   }
 ]
