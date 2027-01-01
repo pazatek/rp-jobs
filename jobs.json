@@ -181,36 +181,6 @@
     }
   },
   {
-    "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49885",
-    "company": "Foxconn Interconnect Technology (FIT)",
-    "position": "Research Engineering Manager \u2013 Advanced Manufacturing and Emerging Technologies",
-    "link": "https://researchpark.illinois.edu/job/research-engineering-manager-advanced-manufacturing-and-emerging-technologies/",
-    "posted_date": "Mon, 30 Nov 2026 20:11:46 +0000",
-    "published_parsed": [
-      2026,
-      11,
-      30,
-      20,
-      11,
-      46,
-      0,
-      334,
-      0
-    ],
-    "discovered_date": "2026-12-08T06:34:07.273211",
-    "badges": {
-      "min_gpa": null,
-      "visa_sponsorship": null,
-      "cpt_opt_required": false,
-      "uiuc_only": false,
-      "class_years": [],
-      "majors": [],
-      "job_type": "full-time",
-      "work_mode": "in-person",
-      "duration": null
-    }
-  },
-  {
     "id": "https://researchpark.illinois.edu/?post_type=job_listing&p=49878",
     "company": "Synchrony",
     "position": "Credit Modeling Intern \u2013 Spring 2027",

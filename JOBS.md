@@ -4,7 +4,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 > **Unofficial:** independently created and maintained; not an official University of Illinois website.
 
-**Updated:** December 31, 2026 at 08:32 PM CST | **Total:** 25
+**Updated:** January 01, 2027 at 10:28 AM CST | **Total:** 24
 
 ---
 
@@ -15,7 +15,6 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 | Rivian | U. of I. Research Park Intern – Data Analytics Intern | Dec 10, 2026 12:39 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-data-analytics-intern/) |
 | Rivian | U. of I. Research Park Intern – Thermal Analysis | Dec 01, 2026 04:59 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-thermal-analysis/) |
 | Rivian | U. of I. Research Park Intern – FPGA Design | Dec 01, 2026 04:56 PM CST | [Apply](https://researchpark.illinois.edu/job/uiuc-research-park-intern-fpga-design-copy/) |
-| Foxconn Interconnect Technology (FIT) | Research Engineering Manager – Advanced Manufacturing and Emerging Technologies | Nov 30, 2026 02:11 PM CST | [Apply](https://researchpark.illinois.edu/job/research-engineering-manager-advanced-manufacturing-and-emerging-technologies/) |
 | Synchrony | Credit Modeling Intern – Spring 2027 | Nov 25, 2026 12:46 PM CST | [Apply](https://researchpark.illinois.edu/job/credit-modeling-intern-spring-2027/) |
 | Synchrony | Workforce Planning & Operations AI Use Case Development – Spring 2027 | Nov 13, 2026 04:24 PM CST | [Apply](https://researchpark.illinois.edu/job/workforce-planning-operations-ai-use-case-development-spring-2027/) |
 | Synchrony | Emerging Technology Intern – Summer 2027 | Nov 13, 2026 04:22 PM CST | [Apply](https://researchpark.illinois.edu/job/emerging-technology-intern-summer-2027/) |
@@ -39,7 +38,7 @@ Auto-updated job listings from the [University of Illinois Research Park](https:
 
 ## Posting Time Distribution
 
-### Job Posting Times (Based on 25 postings)
+### Job Posting Times (Based on 24 postings)
 
 ```
 Jobs
@@ -50,7 +49,7 @@ Jobs
  11 AM │████ 1
  12 PM │████████ 2
   1 PM │███████████████████████████████ 7
-  2 PM │████████ 2
+  2 PM │████ 1
   4 PM │████████████████████████████████████████ 9
        └────────────────────────────────────────
         0                                       9
